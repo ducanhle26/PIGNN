@@ -1,0 +1,15 @@
+# Large data files
+PMU_disturbance/PMU_timeseries/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

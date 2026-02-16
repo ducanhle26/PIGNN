@@ -1,0 +1,4791 @@
+{
+  "1483": {
+    "substations": [
+      "Arcadia",
+      "Northwest"
+    ],
+    "terminals": [
+      "Arcadia-Northwest",
+      "Northwest-Arcadia"
+    ],
+    "terminal_ids": [
+      0,
+      46
+    ],
+    "voltage_kv": 345
+  },
+  "442": {
+    "substations": [
+      "Arcadia",
+      "Seminole"
+    ],
+    "terminals": [
+      "Arcadia-Seminole",
+      "Seminole-Arcadia"
+    ],
+    "terminal_ids": [
+      1,
+      90
+    ],
+    "voltage_kv": 345
+  },
+  "903": {
+    "substations": [
+      "Conoco",
+      "Continental Empire"
+    ],
+    "terminals": [
+      "Conoco-Continental Empire",
+      "Continental Empire-Conoco North"
+    ],
+    "terminal_ids": [
+      2,
+      170
+    ],
+    "voltage_kv": 138
+  },
+  "1330": {
+    "substations": [
+      "Cimarron",
+      "Draper"
+    ],
+    "terminals": [
+      "DRAPER-CIMARRON 2009",
+      "Draper-Cimarron",
+      "Cimarron-Draper"
+    ],
+    "terminal_ids": [
+      3,
+      16,
+      78
+    ],
+    "voltage_kv": 345
+  },
+  "1577": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "FORT SMITH-ANO",
+      "Fort Smith-Arkansas Nuclear One"
+    ],
+    "terminal_ids": [
+      4,
+      24
+    ],
+    "voltage_kv": 500
+  },
+  "1023": {
+    "substations": [
+      "Muskogee",
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "MUSK-PECAN L2",
+      "Muskogee-Pecan Creek Line 2",
+      "Pecan Creek-Muskogee Line 2"
+    ],
+    "terminal_ids": [
+      5,
+      107,
+      220
+    ],
+    "voltage_kv": 345
+  },
+  "1559": {
+    "substations": [
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Terry Road"
+    ],
+    "terminal_ids": [
+      6
+    ],
+    "voltage_kv": 345
+  },
+  "274": {
+    "substations": [
+      "Woodring"
+    ],
+    "terminals": [
+      "WOODRING-CIMARRN"
+    ],
+    "terminal_ids": [
+      7
+    ],
+    "voltage_kv": 345
+  },
+  "416": {
+    "substations": [
+      "38th St",
+      "Belle Isle",
+      "Tulsa"
+    ],
+    "terminals": [
+      "38th St-Belle Isle/Tulsa",
+      "Belle Isle-38th/Tulsa",
+      "Tulsa-Belle Isle/38th Street"
+    ],
+    "terminal_ids": [
+      8,
+      9,
+      426
+    ],
+    "voltage_kv": 138
+  },
+  "959": {
+    "substations": [
+      "Classen",
+      "Meridian",
+      "Western"
+    ],
+    "terminals": [
+      "Classen-Meridian/Western",
+      "Meridian-Classen/Western",
+      "Western-Classen/Meridian"
+    ],
+    "terminal_ids": [
+      10,
+      42,
+      67
+    ],
+    "voltage_kv": 138
+  },
+  "408": {
+    "substations": [
+      "Cimarron",
+      "Division"
+    ],
+    "terminals": [
+      "Division-Cimarron",
+      "Cimarron-Division"
+    ],
+    "terminal_ids": [
+      11,
+      83
+    ],
+    "voltage_kv": 138
+  },
+  "1035": {
+    "substations": [
+      "Division",
+      "Hefner"
+    ],
+    "terminals": [
+      "Division-Hefner",
+      "Hefner-Division"
+    ],
+    "terminal_ids": [
+      12,
+      218
+    ],
+    "voltage_kv": 138
+  },
+  "1598": {
+    "substations": [
+      "Division",
+      "Mustang"
+    ],
+    "terminals": [
+      "Division-Mustang",
+      "Mustang-Division"
+    ],
+    "terminal_ids": [
+      13,
+      45
+    ],
+    "voltage_kv": 138
+  },
+  "1361": {
+    "substations": [
+      "Division",
+      "Silverlake"
+    ],
+    "terminals": [
+      "Division-Silver Lake",
+      "Silverlake-Division"
+    ],
+    "terminal_ids": [
+      14,
+      258
+    ],
+    "voltage_kv": 138
+  },
+  "1476": {
+    "substations": [
+      "Division",
+      "Northwest"
+    ],
+    "terminals": [
+      "Division-Northwest",
+      "Northwest-Division"
+    ],
+    "terminal_ids": [
+      15,
+      50
+    ],
+    "voltage_kv": 138
+  },
+  "223": {
+    "substations": [
+      "Draper",
+      "Seminole"
+    ],
+    "terminals": [
+      "Draper-Seminole Line 1",
+      "Seminole-Draper 1"
+    ],
+    "terminal_ids": [
+      17,
+      97
+    ],
+    "voltage_kv": 345
+  },
+  "811": {
+    "substations": [
+      "Draper",
+      "Seminole"
+    ],
+    "terminals": [
+      "Draper-Seminole Line 2",
+      "Seminole-Draper 2"
+    ],
+    "terminal_ids": [
+      18,
+      98
+    ],
+    "voltage_kv": 345
+  },
+  "810": {
+    "substations": [
+      "Draper",
+      "Seminole"
+    ],
+    "terminals": [
+      "Draper-Seminole Line 3",
+      "Seminole-Draper 3"
+    ],
+    "terminal_ids": [
+      19,
+      99
+    ],
+    "voltage_kv": 345
+  },
+  "1608": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith Transformer 1 (500-345kV)"
+    ],
+    "terminal_ids": [
+      20
+    ],
+    "voltage_kv": 500
+  },
+  "1631": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith Transformer 3 (500-161kV)"
+    ],
+    "terminal_ids": [
+      21
+    ],
+    "voltage_kv": 500
+  },
+  "1059": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith Transformer 4 (500-161kV)"
+    ],
+    "terminal_ids": [
+      22
+    ],
+    "voltage_kv": 500
+  },
+  "1060": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith Transformer 5 (345-161kV)"
+    ],
+    "terminal_ids": [
+      23
+    ],
+    "voltage_kv": 345
+  },
+  "244": {
+    "substations": [
+      "Fort Smith",
+      "Muskogee"
+    ],
+    "terminals": [
+      "Fort Smith-Muskogee",
+      "Muskogee-Fort Smith"
+    ],
+    "terminal_ids": [
+      25,
+      105
+    ],
+    "voltage_kv": 345
+  },
+  "1624": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith-AES/Huntington"
+    ],
+    "terminal_ids": [
+      26
+    ],
+    "voltage_kv": 161
+  },
+  "1386": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith-Third St"
+    ],
+    "terminal_ids": [
+      27
+    ],
+    "voltage_kv": 161
+  },
+  "1625": {
+    "substations": [
+      "Barling",
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith-Barling",
+      "Barling-Fort Smith"
+    ],
+    "terminal_ids": [
+      28,
+      304
+    ],
+    "voltage_kv": 161
+  },
+  "1626": {
+    "substations": [
+      "Fort Smith",
+      "Massard"
+    ],
+    "terminals": [
+      "Fort Smith-Massard",
+      "Massard-Fort Smith"
+    ],
+    "terminal_ids": [
+      29,
+      321
+    ],
+    "voltage_kv": 161
+  },
+  "295": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake Transformer 1 (138-69kV)"
+    ],
+    "terminal_ids": [
+      30
+    ],
+    "voltage_kv": 138
+  },
+  "1225": {
+    "substations": [
+      "Horseshoe Lake",
+      "Lincoln County"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Lincoln County",
+      "Lincoln County-Horseshoe Lake"
+    ],
+    "terminal_ids": [
+      31,
+      296
+    ],
+    "voltage_kv": 138
+  },
+  "854": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Jones Kamo"
+    ],
+    "terminal_ids": [
+      32
+    ],
+    "voltage_kv": 138
+  },
+  "1172": {
+    "substations": [
+      "Arcadia",
+      "Horseshoe Lake",
+      "Memorial"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Arcadia/Memorial",
+      "Memorial-Arcadia/Horseshoe Lake",
+      "Arcadia-HLS/Memorial"
+    ],
+    "terminal_ids": [
+      33,
+      164,
+      217
+    ],
+    "voltage_kv": 138
+  },
+  "469": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Forest Hill/Inglewood"
+    ],
+    "terminal_ids": [
+      34
+    ],
+    "voltage_kv": 138
+  },
+  "773": {
+    "substations": [
+      "Horseshoe Lake",
+      "Reno"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Reno 1",
+      "Reno-Horseshoe Lake L1"
+    ],
+    "terminal_ids": [
+      35,
+      418
+    ],
+    "voltage_kv": 138
+  },
+  "990": {
+    "substations": [
+      "Horseshoe Lake",
+      "Reno"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Reno 2",
+      "Reno-Horseshoe Lake L2"
+    ],
+    "terminal_ids": [
+      36,
+      420
+    ],
+    "voltage_kv": 138
+  },
+  "720": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake-SE 15th St"
+    ],
+    "terminal_ids": [
+      37
+    ],
+    "voltage_kv": 138
+  },
+  "1114": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake Unit 6"
+    ],
+    "terminal_ids": [
+      38
+    ],
+    "voltage_kv": 138
+  },
+  "1115": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake Unit 7"
+    ],
+    "terminal_ids": [
+      39
+    ],
+    "voltage_kv": 138
+  },
+  "997": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake Unit 8"
+    ],
+    "terminal_ids": [
+      40
+    ],
+    "voltage_kv": 138
+  },
+  "1116": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Unit 9,10"
+    ],
+    "terminal_ids": [
+      41
+    ],
+    "voltage_kv": 138
+  },
+  "1676": {
+    "substations": [
+      "Muskogee",
+      "Three Rivers"
+    ],
+    "terminals": [
+      "Muskogee-Three Rivers",
+      "Three Rivers-Muskogee"
+    ],
+    "terminal_ids": [
+      43,
+      531
+    ],
+    "voltage_kv": 161
+  },
+  "613": {
+    "substations": [
+      "Cimarron",
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang-Cimarron",
+      "Cimarron-Mustang"
+    ],
+    "terminal_ids": [
+      44,
+      87
+    ],
+    "voltage_kv": 138
+  },
+  "1502": {
+    "substations": [
+      "Cimarron",
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest-Cimarron",
+      "Cimarron-Northwest"
+    ],
+    "terminal_ids": [
+      47,
+      80
+    ],
+    "voltage_kv": 345
+  },
+  "1249": {
+    "substations": [
+      "Northwest",
+      "Spring Creek"
+    ],
+    "terminals": [
+      "Northwest-Spring Creek",
+      "Spring Creek-Northwest"
+    ],
+    "terminal_ids": [
+      48,
+      177
+    ],
+    "voltage_kv": 345
+  },
+  "1498": {
+    "substations": [
+      "Mathewson",
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest-Mathewson",
+      "Mathewson-Northwest"
+    ],
+    "terminal_ids": [
+      49,
+      352
+    ],
+    "voltage_kv": 345
+  },
+  "1362": {
+    "substations": [
+      "Northwest",
+      "Silverlake"
+    ],
+    "terminals": [
+      "Northwest-Silver Lake",
+      "Silverlake-Northwest"
+    ],
+    "terminal_ids": [
+      51,
+      259
+    ],
+    "voltage_kv": 138
+  },
+  "824": {
+    "substations": [
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest-Lone Oak"
+    ],
+    "terminal_ids": [
+      52
+    ],
+    "voltage_kv": 138
+  },
+  "1524": {
+    "substations": [
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest-CWC/Ketch"
+    ],
+    "terminal_ids": [
+      53
+    ],
+    "voltage_kv": 138
+  },
+  "804": {
+    "substations": [
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest Transformer 2 (345-138kV)"
+    ],
+    "terminal_ids": [
+      54
+    ],
+    "voltage_kv": 345
+  },
+  "1080": {
+    "substations": [
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest Transformer 3 (345-138kV)"
+    ],
+    "terminal_ids": [
+      55
+    ],
+    "voltage_kv": 345
+  },
+  "1375": {
+    "substations": [
+      "OU Windspirit",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "OU Windspirit-Woodward EHV",
+      "Woodward EHV-OU Windspirit*"
+    ],
+    "terminal_ids": [
+      56,
+      115
+    ],
+    "voltage_kv": 138
+  },
+  "1363": {
+    "substations": [
+      "Quail Creek",
+      "Silverlake"
+    ],
+    "terminals": [
+      "Quail Creek-Silver Lake",
+      "Silverlake-QuailCreek"
+    ],
+    "terminal_ids": [
+      57,
+      260
+    ],
+    "voltage_kv": 138
+  },
+  "314": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Osage"
+    ],
+    "terminal_ids": [
+      58
+    ],
+    "voltage_kv": 138
+  },
+  "562": {
+    "substations": [
+      "Sooner",
+      "Spring Creek"
+    ],
+    "terminals": [
+      "Sooner-Spring Creek",
+      "Spring Creek-Sooner"
+    ],
+    "terminal_ids": [
+      59,
+      178
+    ],
+    "voltage_kv": 345
+  },
+  "1722": {
+    "substations": [
+      "Pintail",
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Pintail",
+      "Pintail-Sooner"
+    ],
+    "terminal_ids": [
+      60,
+      520
+    ],
+    "voltage_kv": 345
+  },
+  "874": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner Unit 1"
+    ],
+    "terminal_ids": [
+      61
+    ],
+    "voltage_kv": 138
+  },
+  "873": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner Unit 2"
+    ],
+    "terminal_ids": [
+      62
+    ],
+    "voltage_kv": 345
+  },
+  "131": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-White Eagle"
+    ],
+    "terminal_ids": [
+      63
+    ],
+    "voltage_kv": 138
+  },
+  "535": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner Transformer 5 (345-138kV)"
+    ],
+    "terminal_ids": [
+      64
+    ],
+    "voltage_kv": 345
+  },
+  "259": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Cow Creek/Stillwater"
+    ],
+    "terminal_ids": [
+      65
+    ],
+    "voltage_kv": 138
+  },
+  "275": {
+    "substations": [
+      "Cow Creek",
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Cow Creek",
+      "Cow Creek-Sooner"
+    ],
+    "terminal_ids": [
+      66,
+      379
+    ],
+    "voltage_kv": 138
+  },
+  "1605": {
+    "substations": [
+      "Redington",
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Redington",
+      "Redington-Woodring"
+    ],
+    "terminal_ids": [
+      68,
+      448
+    ],
+    "voltage_kv": 345
+  },
+  "1721": {
+    "substations": [
+      "Pintail",
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Pintail",
+      "Pintail-Woodring"
+    ],
+    "terminal_ids": [
+      69,
+      521
+    ],
+    "voltage_kv": 345
+  },
+  "1348": {
+    "substations": [
+      "Hunter",
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Hunter",
+      "Hunter-Woodring"
+    ],
+    "terminal_ids": [
+      70,
+      185
+    ],
+    "voltage_kv": 345
+  },
+  "350": {
+    "substations": [
+      "Cottonwood Creek",
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Cottonwood Creek",
+      "Cottonwood Creek-Woodring"
+    ],
+    "terminal_ids": [
+      71,
+      348
+    ],
+    "voltage_kv": 138
+  },
+  "832": {
+    "substations": [
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Cow Creek"
+    ],
+    "terminal_ids": [
+      72
+    ],
+    "voltage_kv": 138
+  },
+  "54": {
+    "substations": [
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Hennessey/South 4th"
+    ],
+    "terminal_ids": [
+      73
+    ],
+    "voltage_kv": 138
+  },
+  "1512": {
+    "substations": [
+      "Fairmont",
+      "South 4th",
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Fairmont/South 4th St",
+      "Fairmont-South 4th/Woodring",
+      "South 4th-Fairmont/Woodring"
+    ],
+    "terminal_ids": [
+      74,
+      357,
+      363
+    ],
+    "voltage_kv": 138
+  },
+  "1091": {
+    "substations": [
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring Transformer 2 (345-138kV)"
+    ],
+    "terminal_ids": [
+      75
+    ],
+    "voltage_kv": 345
+  },
+  "1327": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron Transformer 1 (345-138kV)"
+    ],
+    "terminal_ids": [
+      76
+    ],
+    "voltage_kv": 345
+  },
+  "1328": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron Transformer 2 (345-138kV)"
+    ],
+    "terminal_ids": [
+      77
+    ],
+    "voltage_kv": 345
+  },
+  "1356": {
+    "substations": [
+      "Cimarron",
+      "Minco"
+    ],
+    "terminals": [
+      "Cimarron-Minco",
+      "Minco-Cimarron"
+    ],
+    "terminal_ids": [
+      79,
+      127
+    ],
+    "voltage_kv": 345
+  },
+  "1500": {
+    "substations": [
+      "Cimarron",
+      "Mathewson"
+    ],
+    "terminals": [
+      "Cimarron-Mathewson Line 1",
+      "Mathewson-Cimarron Line 1"
+    ],
+    "terminal_ids": [
+      81,
+      366
+    ],
+    "voltage_kv": 345
+  },
+  "1579": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron-Leonard"
+    ],
+    "terminal_ids": [
+      82
+    ],
+    "voltage_kv": 138
+  },
+  "886": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron-El Reno"
+    ],
+    "terminal_ids": [
+      84
+    ],
+    "voltage_kv": 138
+  },
+  "1338": {
+    "substations": [
+      "Cimarron",
+      "El Reno"
+    ],
+    "terminals": [
+      "Cimarron-El Reno/Jensen Road",
+      "El Reno-Cimarron/Jensen Rd"
+    ],
+    "terminal_ids": [
+      85,
+      431
+    ],
+    "voltage_kv": 138
+  },
+  "589": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron-McClain"
+    ],
+    "terminal_ids": [
+      86
+    ],
+    "voltage_kv": 138
+  },
+  "1383": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole Transformer 1 (345-138kV)"
+    ],
+    "terminal_ids": [
+      88
+    ],
+    "voltage_kv": 345
+  },
+  "139": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole Transformer 2 (345-138kV)"
+    ],
+    "terminal_ids": [
+      89
+    ],
+    "voltage_kv": 345
+  },
+  "228": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Pittsburg"
+    ],
+    "terminal_ids": [
+      91
+    ],
+    "voltage_kv": 345
+  },
+  "774": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole Unit 3"
+    ],
+    "terminal_ids": [
+      92
+    ],
+    "voltage_kv": 345
+  },
+  "443": {
+    "substations": [
+      "Park Lane",
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Arbuckle/Park Lane",
+      "Park Lane-Arbuckle/Seminole"
+    ],
+    "terminal_ids": [
+      93,
+      134
+    ],
+    "voltage_kv": 138
+  },
+  "624": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Maud 1"
+    ],
+    "terminal_ids": [
+      95
+    ],
+    "voltage_kv": 138
+  },
+  "467": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Maud 2"
+    ],
+    "terminal_ids": [
+      96
+    ],
+    "voltage_kv": 138
+  },
+  "835": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole Unit 2"
+    ],
+    "terminal_ids": [
+      100
+    ],
+    "voltage_kv": 345
+  },
+  "402": {
+    "substations": [
+      "Paoli",
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Paoli",
+      "Paoli-Seminole"
+    ],
+    "terminal_ids": [
+      101,
+      201
+    ],
+    "voltage_kv": 138
+  },
+  "768": {
+    "substations": [
+      "Park Lane",
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole-Park Lane",
+      "Park Lane-Seminole"
+    ],
+    "terminal_ids": [
+      102,
+      382
+    ],
+    "voltage_kv": 138
+  },
+  "775": {
+    "substations": [
+      "Seminole"
+    ],
+    "terminals": [
+      "Seminole Unit 1"
+    ],
+    "terminal_ids": [
+      103
+    ],
+    "voltage_kv": 138
+  },
+  "493": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee-Clarksville"
+    ],
+    "terminal_ids": [
+      104
+    ],
+    "voltage_kv": 345
+  },
+  "975": {
+    "substations": [
+      "Muskogee",
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Muskogee-Pecan Creek Line 1",
+      "Pecan Creek-Muskogee Line 1"
+    ],
+    "terminal_ids": [
+      106,
+      219
+    ],
+    "voltage_kv": 345
+  },
+  "1377": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee-Canadian River"
+    ],
+    "terminal_ids": [
+      108
+    ],
+    "voltage_kv": 345
+  },
+  "860": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee Unit 4"
+    ],
+    "terminal_ids": [
+      109
+    ],
+    "voltage_kv": 345
+  },
+  "862": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee Unit 5"
+    ],
+    "terminal_ids": [
+      110
+    ],
+    "voltage_kv": 345
+  },
+  "863": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee Unit 6"
+    ],
+    "terminal_ids": [
+      111
+    ],
+    "voltage_kv": 345
+  },
+  "1620": {
+    "substations": [
+      "Tatonga",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Tatonga Line 1",
+      "Tatonga-Woodward EHV L1"
+    ],
+    "terminal_ids": [
+      112,
+      147
+    ],
+    "voltage_kv": 345
+  },
+  "1400": {
+    "substations": [
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Keenan*"
+    ],
+    "terminal_ids": [
+      114
+    ],
+    "voltage_kv": 138
+  },
+  "970": {
+    "substations": [
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek-Riverside (AEP)"
+    ],
+    "terminal_ids": [
+      118
+    ],
+    "voltage_kv": 345
+  },
+  "918": {
+    "substations": [
+      "Centennial",
+      "Woodward"
+    ],
+    "terminals": [
+      "Woodward-Centennial*",
+      "Centennial-Woodward"
+    ],
+    "terminal_ids": [
+      119,
+      120
+    ],
+    "voltage_kv": 138
+  },
+  "876": {
+    "substations": [
+      "South 4th"
+    ],
+    "terminals": [
+      "South 4th Street-Enid/NE Enid"
+    ],
+    "terminal_ids": [
+      121
+    ],
+    "voltage_kv": 69
+  },
+  "1017": {
+    "substations": [
+      "Arcadia",
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud-Arcadia 1",
+      "Arcadia-Redbud Line 1"
+    ],
+    "terminal_ids": [
+      122,
+      211
+    ],
+    "voltage_kv": 345
+  },
+  "687": {
+    "substations": [
+      "Arcadia",
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud-Arcadia 2",
+      "Arcadia-Redbud Line 2"
+    ],
+    "terminal_ids": [
+      123,
+      212
+    ],
+    "voltage_kv": 345
+  },
+  "693": {
+    "substations": [
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud-Riverside"
+    ],
+    "terminal_ids": [
+      124
+    ],
+    "voltage_kv": 345
+  },
+  "715": {
+    "substations": [
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud Unit 1, 2"
+    ],
+    "terminal_ids": [
+      125
+    ],
+    "voltage_kv": 345
+  },
+  "716": {
+    "substations": [
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud Unit 3, 4"
+    ],
+    "terminal_ids": [
+      126
+    ],
+    "voltage_kv": 345
+  },
+  "1322": {
+    "substations": [
+      "Gracemont",
+      "Minco"
+    ],
+    "terminals": [
+      "Minco-Gracemont",
+      "Gracemont-Minco"
+    ],
+    "terminal_ids": [
+      128,
+      172
+    ],
+    "voltage_kv": 345
+  },
+  "1211": {
+    "substations": [
+      "Minco"
+    ],
+    "terminals": [
+      "Minco-Minco Wind*"
+    ],
+    "terminal_ids": [
+      129
+    ],
+    "voltage_kv": 345
+  },
+  "1223": {
+    "substations": [
+      "Bellcow"
+    ],
+    "terminals": [
+      "Bellcow-Bristow"
+    ],
+    "terminal_ids": [
+      130
+    ],
+    "voltage_kv": 138
+  },
+  "1580": {
+    "substations": [
+      "Bellcow",
+      "Warwick"
+    ],
+    "terminals": [
+      "Bellcow-Warwick",
+      "Warwick-Bellcow"
+    ],
+    "terminal_ids": [
+      131,
+      410
+    ],
+    "voltage_kv": 138
+  },
+  "1578": {
+    "substations": [
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang-Penn"
+    ],
+    "terminal_ids": [
+      132
+    ],
+    "voltage_kv": 69
+  },
+  "218": {
+    "substations": [
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang-El Reno"
+    ],
+    "terminal_ids": [
+      133
+    ],
+    "voltage_kv": 69
+  },
+  "53": {
+    "substations": [
+      "Penn"
+    ],
+    "terminals": [
+      "Penn-Sage/SW 5th"
+    ],
+    "terminal_ids": [
+      135
+    ],
+    "voltage_kv": 69
+  },
+  "1413": {
+    "substations": [
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang-SW 5th St"
+    ],
+    "terminal_ids": [
+      136
+    ],
+    "voltage_kv": 138
+  },
+  "1178": {
+    "substations": [
+      "Woodward",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Woodward Line 1",
+      "Woodward-Woodward EHV L1"
+    ],
+    "terminal_ids": [
+      137,
+      450
+    ],
+    "voltage_kv": 138
+  },
+  "1393": {
+    "substations": [
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Woodward Line 2"
+    ],
+    "terminal_ids": [
+      138
+    ],
+    "voltage_kv": 138
+  },
+  "1488": {
+    "substations": [
+      "Foundation",
+      "Rocky Point",
+      "Russett"
+    ],
+    "terminals": [
+      "Rocky Point-Foundation/Russett",
+      "Russett-Foundation/Rocky Point",
+      "Foundation-Rocky Point/Russett"
+    ],
+    "terminal_ids": [
+      139,
+      176,
+      191
+    ],
+    "voltage_kv": 138
+  },
+  "1045": {
+    "substations": [
+      "McClain",
+      "Penn",
+      "Southgate"
+    ],
+    "terminals": [
+      "Penn-McClain/Southgate",
+      "Southgate-Mcclain/Penn",
+      "McClain-Pennsylvania/SouthGate"
+    ],
+    "terminal_ids": [
+      140,
+      181,
+      261
+    ],
+    "voltage_kv": 138
+  },
+  "1229": {
+    "substations": [
+      "Johnston County"
+    ],
+    "terminals": [
+      "Johnston County-Arbuckle"
+    ],
+    "terminal_ids": [
+      141
+    ],
+    "voltage_kv": 138
+  },
+  "1230": {
+    "substations": [
+      "Caney Creek",
+      "Johnston County"
+    ],
+    "terminals": [
+      "Johnston County-Caney Creek",
+      "Caney Creek-Johnston County"
+    ],
+    "terminal_ids": [
+      142,
+      267
+    ],
+    "voltage_kv": 138
+  },
+  "1228": {
+    "substations": [
+      "Johnston County",
+      "Russett"
+    ],
+    "terminals": [
+      "Johnston County-Russett",
+      "Russett-Johnston County"
+    ],
+    "terminal_ids": [
+      143,
+      174
+    ],
+    "voltage_kv": 138
+  },
+  "1226": {
+    "substations": [
+      "Johnston County",
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Johnston County-Sunnyside",
+      "Sunnyside-Johnston County"
+    ],
+    "terminal_ids": [
+      144,
+      154
+    ],
+    "voltage_kv": 345
+  },
+  "1536": {
+    "substations": [
+      "Johnston County"
+    ],
+    "terminals": [
+      "Johnston County-Pittsburg(AEP)"
+    ],
+    "terminal_ids": [
+      145
+    ],
+    "voltage_kv": 345
+  },
+  "1619": {
+    "substations": [
+      "Mathewson",
+      "Tatonga"
+    ],
+    "terminals": [
+      "Tatonga-Mathewson L1",
+      "Mathewson-Tatonga L1"
+    ],
+    "terminal_ids": [
+      146,
+      353
+    ],
+    "voltage_kv": 345
+  },
+  "1617": {
+    "substations": [
+      "Crossroads",
+      "Tatonga"
+    ],
+    "terminals": [
+      "Tatonga-Crossroads*",
+      "Crossroads-Tatonga"
+    ],
+    "terminal_ids": [
+      148,
+      149
+    ],
+    "voltage_kv": 345
+  },
+  "1173": {
+    "substations": [
+      "Dewey"
+    ],
+    "terminals": [
+      "Dewey-Taloga Wind*"
+    ],
+    "terminal_ids": [
+      150
+    ],
+    "voltage_kv": 138
+  },
+  "1533": {
+    "substations": [
+      "Dewey",
+      "Roman Nose"
+    ],
+    "terminals": [
+      "Dewey-Roman Nose",
+      "Roman Nose-Dewey"
+    ],
+    "terminal_ids": [
+      151,
+      408
+    ],
+    "voltage_kv": 138
+  },
+  "935": {
+    "substations": [
+      "Dewey"
+    ],
+    "terminals": [
+      "Dewey-Taloga (WFEC)"
+    ],
+    "terminal_ids": [
+      152
+    ],
+    "voltage_kv": 138
+  },
+  "1180": {
+    "substations": [
+      "Dewey",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Dewey-Woodward EHV",
+      "Woodward EHV-Dewey"
+    ],
+    "terminal_ids": [
+      153,
+      155
+    ],
+    "voltage_kv": 138
+  },
+  "606": {
+    "substations": [
+      "Continental Empire",
+      "White Eagle"
+    ],
+    "terminals": [
+      "Continental Empire-White Eagle",
+      "White Eagle-Continental Empire"
+    ],
+    "terminal_ids": [
+      156,
+      512
+    ],
+    "voltage_kv": 138
+  },
+  "579": {
+    "substations": [
+      "Healdton Tap",
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Healdton Tap",
+      "Healdton Tap-Sunnyside"
+    ],
+    "terminal_ids": [
+      157,
+      461
+    ],
+    "voltage_kv": 138
+  },
+  "1454": {
+    "substations": [
+      "Carter County",
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Carter County",
+      "Carter County-Sunnyside"
+    ],
+    "terminal_ids": [
+      158,
+      275
+    ],
+    "voltage_kv": 138
+  },
+  "79": {
+    "substations": [
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Rocky Point"
+    ],
+    "terminal_ids": [
+      159
+    ],
+    "voltage_kv": 138
+  },
+  "1298": {
+    "substations": [
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside Transformer 3"
+    ],
+    "terminal_ids": [
+      160
+    ],
+    "voltage_kv": 345
+  },
+  "1046": {
+    "substations": [
+      "Oak Creek",
+      "Penn"
+    ],
+    "terminals": [
+      "Penn-Oak Creek",
+      "Oak Creek-Penn"
+    ],
+    "terminal_ids": [
+      161,
+      317
+    ],
+    "voltage_kv": 138
+  },
+  "1006": {
+    "substations": [
+      "Memorial",
+      "Skyline"
+    ],
+    "terminals": [
+      "Skyline-Memorial",
+      "Memorial-Skyline"
+    ],
+    "terminal_ids": [
+      162,
+      166
+    ],
+    "voltage_kv": 138
+  },
+  "1214": {
+    "substations": [
+      "Memorial",
+      "Stonewall"
+    ],
+    "terminals": [
+      "Memorial-Stonewall",
+      "Stonewall-Memorial"
+    ],
+    "terminal_ids": [
+      163,
+      167
+    ],
+    "voltage_kv": 138
+  },
+  "174": {
+    "substations": [
+      "Belle Isle",
+      "Hefner",
+      "Memorial"
+    ],
+    "terminals": [
+      "Memorial-Belle Isle/Hefner",
+      "Hefner-Belle Isle/Memorial",
+      "Belle Isle-Hefner/Memorial"
+    ],
+    "terminal_ids": [
+      165,
+      180,
+      475
+    ],
+    "voltage_kv": 138
+  },
+  "1215": {
+    "substations": [
+      "Stonewall"
+    ],
+    "terminals": [
+      "Stonewall-Western"
+    ],
+    "terminal_ids": [
+      168
+    ],
+    "voltage_kv": 138
+  },
+  "998": {
+    "substations": [
+      "Penn"
+    ],
+    "terminals": [
+      "Penn-Hobby Lobby/SW 5th"
+    ],
+    "terminal_ids": [
+      169
+    ],
+    "voltage_kv": 138
+  },
+  "1739": {
+    "substations": [
+      "Gracemont"
+    ],
+    "terminals": [
+      "Gracemont-Treasure Island"
+    ],
+    "terminal_ids": [
+      171
+    ],
+    "voltage_kv": 345
+  },
+  "1325": {
+    "substations": [
+      "Gracemont"
+    ],
+    "terminals": [
+      "Gracemont-Washita Line 2"
+    ],
+    "terminal_ids": [
+      173
+    ],
+    "voltage_kv": 138
+  },
+  "365": {
+    "substations": [
+      "Russett"
+    ],
+    "terminals": [
+      "Russett-Brown"
+    ],
+    "terminal_ids": [
+      175
+    ],
+    "voltage_kv": 138
+  },
+  "1506": {
+    "substations": [
+      "Chickasaw",
+      "Honey Creek",
+      "Uniroyal"
+    ],
+    "terminals": [
+      "Chickasaw-Honey Creek/Uniroyal",
+      "Uniroyal-Chickasaw/Honey Creek",
+      "Honey Creek-Chickasaw/Uniroyal"
+    ],
+    "terminal_ids": [
+      179,
+      199,
+      350
+    ],
+    "voltage_kv": 138
+  },
+  "1053": {
+    "substations": [
+      "Hefner",
+      "Tulsa"
+    ],
+    "terminals": [
+      "Hefner-Tulsa",
+      "Tulsa-Hefner"
+    ],
+    "terminal_ids": [
+      182,
+      425
+    ],
+    "voltage_kv": 138
+  },
+  "1346": {
+    "substations": [
+      "Hunter"
+    ],
+    "terminals": [
+      "Hunter-Chisholm View*"
+    ],
+    "terminal_ids": [
+      183
+    ],
+    "voltage_kv": 345
+  },
+  "1433": {
+    "substations": [
+      "Hunter",
+      "Renfrow"
+    ],
+    "terminals": [
+      "Hunter-Renfrow",
+      "Renfrow-Hunter"
+    ],
+    "terminal_ids": [
+      184,
+      290
+    ],
+    "voltage_kv": 345
+  },
+  "1324": {
+    "substations": [
+      "Gracemont"
+    ],
+    "terminals": [
+      "Gracemont-Anadarko"
+    ],
+    "terminal_ids": [
+      186
+    ],
+    "voltage_kv": 138
+  },
+  "1326": {
+    "substations": [
+      "Gracemont"
+    ],
+    "terminals": [
+      "Gracemont-Washita Line 1"
+    ],
+    "terminal_ids": [
+      187
+    ],
+    "voltage_kv": 138
+  },
+  "1369": {
+    "substations": [
+      "Nardin"
+    ],
+    "terminals": [
+      "Nardin-Blackwell Wind*"
+    ],
+    "terminal_ids": [
+      188
+    ],
+    "voltage_kv": 69
+  },
+  "1497": {
+    "substations": [
+      "Cimarron"
+    ],
+    "terminals": [
+      "Cimarron-Shepard Ave*"
+    ],
+    "terminal_ids": [
+      189
+    ],
+    "voltage_kv": 345
+  },
+  "1299": {
+    "substations": [
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Hugo"
+    ],
+    "terminal_ids": [
+      190
+    ],
+    "voltage_kv": 345
+  },
+  "1371": {
+    "substations": [
+      "Chikaskia",
+      "Nardin"
+    ],
+    "terminals": [
+      "Nardin-Chikaskia",
+      "Chikaskia-Nardin"
+    ],
+    "terminal_ids": [
+      192,
+      407
+    ],
+    "voltage_kv": 69
+  },
+  "1467": {
+    "substations": [
+      "Grant County",
+      "Nardin"
+    ],
+    "terminals": [
+      "Nardin-Grant County",
+      "Grant County-Nardin"
+    ],
+    "terminal_ids": [
+      193,
+      271
+    ],
+    "voltage_kv": 69
+  },
+  "1351": {
+    "substations": [
+      "Bristow",
+      "Greenwood"
+    ],
+    "terminals": [
+      "Greenwood-Bristow",
+      "Bristow-Greenwood"
+    ],
+    "terminal_ids": [
+      194,
+      388
+    ],
+    "voltage_kv": 138
+  },
+  "1396": {
+    "substations": [
+      "Cushing Tap",
+      "Greenwood"
+    ],
+    "terminals": [
+      "Greenwood-Cushing Tap",
+      "Cushing Tap-Greenwood"
+    ],
+    "terminal_ids": [
+      195,
+      459
+    ],
+    "voltage_kv": 138
+  },
+  "1590": {
+    "substations": [
+      "Greenwood",
+      "Tryon"
+    ],
+    "terminals": [
+      "Greenwood-Tryon",
+      "Tryon-Greenwood"
+    ],
+    "terminal_ids": [
+      196,
+      453
+    ],
+    "voltage_kv": 138
+  },
+  "1350": {
+    "substations": [
+      "Greenwood"
+    ],
+    "terminals": [
+      "Greenwood-Cushing Tap 69kV"
+    ],
+    "terminal_ids": [
+      197
+    ],
+    "voltage_kv": 69
+  },
+  "1352": {
+    "substations": [
+      "Greenwood",
+      "Oak Grove"
+    ],
+    "terminals": [
+      "Greenwood-Oak Grove",
+      "Oak Grove-Greenwood"
+    ],
+    "terminal_ids": [
+      198,
+      339
+    ],
+    "voltage_kv": 69
+  },
+  "988": {
+    "substations": [
+      "Cedar Lane",
+      "Paoli"
+    ],
+    "terminals": [
+      "Paoli-Cedar Lane/Canadian",
+      "Cedar Lane-Canadian/Paoli"
+    ],
+    "terminal_ids": [
+      200,
+      295
+    ],
+    "voltage_kv": 138
+  },
+  "357": {
+    "substations": [
+      "Paoli"
+    ],
+    "terminals": [
+      "Paoli-Pauls Valley"
+    ],
+    "terminal_ids": [
+      202
+    ],
+    "voltage_kv": 69
+  },
+  "1569": {
+    "substations": [
+      "Bodle",
+      "Butterfield"
+    ],
+    "terminals": [
+      "Bodle-Brown/Butterfield",
+      "Butterfield-Bodle/Brown"
+    ],
+    "terminal_ids": [
+      203,
+      499
+    ],
+    "voltage_kv": 138
+  },
+  "1571": {
+    "substations": [
+      "Bodle",
+      "Brown",
+      "Caney Creek"
+    ],
+    "terminals": [
+      "Bodle-Brown/Caney Creek",
+      "Brown-Bodle/Caney Creek",
+      "Caney Creek-Bodle/Brown"
+    ],
+    "terminal_ids": [
+      204,
+      332,
+      502
+    ],
+    "voltage_kv": 138
+  },
+  "1339": {
+    "substations": [
+      "Massard",
+      "Oak Park"
+    ],
+    "terminals": [
+      "Oak Park-Massard",
+      "Massard-Oak Park"
+    ],
+    "terminal_ids": [
+      205,
+      320
+    ],
+    "voltage_kv": 161
+  },
+  "1387": {
+    "substations": [
+      "Oak Park"
+    ],
+    "terminals": [
+      "Oak Park-Third St"
+    ],
+    "terminal_ids": [
+      206
+    ],
+    "voltage_kv": 161
+  },
+  "1341": {
+    "substations": [
+      "Oak Park",
+      "VBI"
+    ],
+    "terminals": [
+      "Oak Park-VBI",
+      "VBI-Oak Park"
+    ],
+    "terminal_ids": [
+      207,
+      315
+    ],
+    "voltage_kv": 161
+  },
+  "1294": {
+    "substations": [
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Cleveland"
+    ],
+    "terminal_ids": [
+      208
+    ],
+    "voltage_kv": 345
+  },
+  "1484": {
+    "substations": [
+      "Ranch Road",
+      "Sooner"
+    ],
+    "terminals": [
+      "Sooner-Ranch Road",
+      "Ranch Road-Sooner"
+    ],
+    "terminal_ids": [
+      209,
+      309
+    ],
+    "voltage_kv": 345
+  },
+  "1344": {
+    "substations": [
+      "Minco"
+    ],
+    "terminals": [
+      "Minco-Minco 3 Wind*"
+    ],
+    "terminal_ids": [
+      210
+    ],
+    "voltage_kv": 345
+  },
+  "1314": {
+    "substations": [
+      "Arcadia"
+    ],
+    "terminals": [
+      "Arcadia Transformer 2 (345-138kV)"
+    ],
+    "terminal_ids": [
+      213
+    ],
+    "voltage_kv": 345
+  },
+  "1315": {
+    "substations": [
+      "Arcadia"
+    ],
+    "terminals": [
+      "Arcadia Transformer 3 (345-138kV)"
+    ],
+    "terminal_ids": [
+      214
+    ],
+    "voltage_kv": 345
+  },
+  "1316": {
+    "substations": [
+      "Arcadia"
+    ],
+    "terminals": [
+      "Arcadia Transformer 4 (345-138kV)"
+    ],
+    "terminal_ids": [
+      215
+    ],
+    "voltage_kv": 345
+  },
+  "1028": {
+    "substations": [
+      "Arcadia"
+    ],
+    "terminals": [
+      "Arcadia-Jones Kamo"
+    ],
+    "terminal_ids": [
+      216
+    ],
+    "voltage_kv": 138
+  },
+  "1183": {
+    "substations": [
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek-Agency"
+    ],
+    "terminal_ids": [
+      221
+    ],
+    "voltage_kv": 161
+  },
+  "327": {
+    "substations": [
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek Transformer 1 (161-345kV)"
+    ],
+    "terminal_ids": [
+      222
+    ],
+    "voltage_kv": 161
+  },
+  "1425": {
+    "substations": [
+      "FIve Tribes",
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek-Five Tribes",
+      "Five Tribes-Pecan Creek"
+    ],
+    "terminal_ids": [
+      223,
+      478
+    ],
+    "voltage_kv": 161
+  },
+  "1065": {
+    "substations": [
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek Transformer 2 (161-345kV)"
+    ],
+    "terminal_ids": [
+      224
+    ],
+    "voltage_kv": 161
+  },
+  "1417": {
+    "substations": [
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek Transformer 3 (161-138kV)"
+    ],
+    "terminal_ids": [
+      225
+    ],
+    "voltage_kv": 161
+  },
+  "1415": {
+    "substations": [
+      "Bristow",
+      "Pecan Creek"
+    ],
+    "terminals": [
+      "Pecan Creek-Bristow",
+      "Bristow-Pecan Creek"
+    ],
+    "terminal_ids": [
+      226,
+      389
+    ],
+    "voltage_kv": 138
+  },
+  "644": {
+    "substations": [
+      "Arcadia",
+      "Cottonwood Creek"
+    ],
+    "terminals": [
+      "Arcadia-Cottonwood Creek",
+      "Cottonwood Creek-Arcadia"
+    ],
+    "terminal_ids": [
+      227,
+      346
+    ],
+    "voltage_kv": 138
+  },
+  "784": {
+    "substations": [
+      "Arcadia"
+    ],
+    "terminals": [
+      "Arcadia-Danforth"
+    ],
+    "terminal_ids": [
+      228
+    ],
+    "voltage_kv": 138
+  },
+  "326": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee-Ft Gibson/Gore"
+    ],
+    "terminal_ids": [
+      229
+    ],
+    "voltage_kv": 161
+  },
+  "391": {
+    "substations": [
+      "Muskogee"
+    ],
+    "terminals": [
+      "Muskogee-Tahlequah"
+    ],
+    "terminal_ids": [
+      230
+    ],
+    "voltage_kv": 161
+  },
+  "1649": {
+    "substations": [
+      "Knobhill"
+    ],
+    "terminals": [
+      "Knobhill-Noel Line 1"
+    ],
+    "terminal_ids": [
+      231
+    ],
+    "voltage_kv": 138
+  },
+  "1385": {
+    "substations": [
+      "Muskogee",
+      "Seminole"
+    ],
+    "terminals": [
+      "Muskogee-Seminole",
+      "Seminole-Muskogee"
+    ],
+    "terminal_ids": [
+      232,
+      237
+    ],
+    "voltage_kv": 345
+  },
+  "1305": {
+    "substations": [
+      "Sunnyside"
+    ],
+    "terminals": [
+      "Sunnyside-Uniroyal"
+    ],
+    "terminal_ids": [
+      233
+    ],
+    "voltage_kv": 138
+  },
+  "1048": {
+    "substations": [
+      "Windfarm SS",
+      "Woodward"
+    ],
+    "terminals": [
+      "Woodward-Windfarm SS",
+      "Windfarm SS-Woodward"
+    ],
+    "terminal_ids": [
+      234,
+      330
+    ],
+    "voltage_kv": 138
+  },
+  "89": {
+    "substations": [
+      "Helberg",
+      "Little Spadra"
+    ],
+    "terminals": [
+      "Little Spadra-Helberg",
+      "Helberg-Little Spadra"
+    ],
+    "terminal_ids": [
+      235,
+      238
+    ],
+    "voltage_kv": 69
+  },
+  "1201": {
+    "substations": [
+      "Igo",
+      "Little Spadra"
+    ],
+    "terminals": [
+      "Little Spadra-Igo",
+      "Igo-Little Spadra"
+    ],
+    "terminal_ids": [
+      236,
+      244
+    ],
+    "voltage_kv": 161
+  },
+  "1336": {
+    "substations": [
+      "Helberg"
+    ],
+    "terminals": [
+      "Helberg-Fitzhugh"
+    ],
+    "terminal_ids": [
+      239
+    ],
+    "voltage_kv": 161
+  },
+  "1432": {
+    "substations": [
+      "Cottonwood Creek",
+      "Crescent"
+    ],
+    "terminals": [
+      "Crescent-Cottonwood Creek",
+      "Cottonwood Creek-Crescent"
+    ],
+    "terminal_ids": [
+      240,
+      347
+    ],
+    "voltage_kv": 138
+  },
+  "1431": {
+    "substations": [
+      "Crescent"
+    ],
+    "terminals": [
+      "Crescent-Twin Lakes"
+    ],
+    "terminal_ids": [
+      241
+    ],
+    "voltage_kv": 138
+  },
+  "1198": {
+    "substations": [
+      "Branch",
+      "Igo"
+    ],
+    "terminals": [
+      "Igo-Branch",
+      "Branch-Igo"
+    ],
+    "terminal_ids": [
+      242,
+      265
+    ],
+    "voltage_kv": 161
+  },
+  "1202": {
+    "substations": [
+      "Igo"
+    ],
+    "terminals": [
+      "Igo-Fitzhugh"
+    ],
+    "terminal_ids": [
+      243
+    ],
+    "voltage_kv": 161
+  },
+  "495": {
+    "substations": [
+      "Horseshoe Lake"
+    ],
+    "terminals": [
+      "Horseshoe Lake-Etowah"
+    ],
+    "terminal_ids": [
+      245
+    ],
+    "voltage_kv": 69
+  },
+  "1546": {
+    "substations": [
+      "Badger",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Badger Line 1",
+      "Badger-Woodward EHV Line 1"
+    ],
+    "terminal_ids": [
+      246,
+      399
+    ],
+    "voltage_kv": 345
+  },
+  "1545": {
+    "substations": [
+      "Badger",
+      "Beaver County",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Badger Line 2",
+      "Beaver County-Badger Line 2",
+      "Badger-Beaver County Line 2"
+    ],
+    "terminal_ids": [
+      247,
+      287,
+      398
+    ],
+    "voltage_kv": 345
+  },
+  "1576": {
+    "substations": [
+      "Border",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Border",
+      "Border-Woodward EHV"
+    ],
+    "terminal_ids": [
+      248,
+      272
+    ],
+    "voltage_kv": 345
+  },
+  "80": {
+    "substations": [
+      "Fixico",
+      "Forest Hills",
+      "Maud Tap"
+    ],
+    "terminals": [
+      "Fixico-Forest Hills/Maud Tap",
+      "Maud Tap-Fixico/Forest Hill",
+      "Forest Hills-Fixico/Maud Tap"
+    ],
+    "terminal_ids": [
+      249,
+      252,
+      372
+    ],
+    "voltage_kv": 69
+  },
+  "150": {
+    "substations": [
+      "Fixico"
+    ],
+    "terminals": [
+      "Fixico-Weleetka"
+    ],
+    "terminal_ids": [
+      250
+    ],
+    "voltage_kv": 69
+  },
+  "1446": {
+    "substations": [
+      "Chikaskia",
+      "White Eagle"
+    ],
+    "terminals": [
+      "Chikaskia-Creswell/White Eagle",
+      "White Eagle-Chikaskia/Creswell"
+    ],
+    "terminal_ids": [
+      251,
+      513
+    ],
+    "voltage_kv": 138
+  },
+  "1051": {
+    "substations": [
+      "38th St",
+      "Mustang"
+    ],
+    "terminals": [
+      "38th St-Mustang",
+      "Mustang-38th Street"
+    ],
+    "terminal_ids": [
+      253,
+      432
+    ],
+    "voltage_kv": 69
+  },
+  "574": {
+    "substations": [
+      "38th St"
+    ],
+    "terminals": [
+      "38th St-May"
+    ],
+    "terminal_ids": [
+      254
+    ],
+    "voltage_kv": 69
+  },
+  "1414": {
+    "substations": [
+      "Classen"
+    ],
+    "terminals": [
+      "Classen-SW 5th St"
+    ],
+    "terminal_ids": [
+      255
+    ],
+    "voltage_kv": 138
+  },
+  "1287": {
+    "substations": [
+      "Chigley"
+    ],
+    "terminals": [
+      "Chigley-Arbuckle"
+    ],
+    "terminal_ids": [
+      256
+    ],
+    "voltage_kv": 138
+  },
+  "1380": {
+    "substations": [
+      "Chigley"
+    ],
+    "terminals": [
+      "Chigley-Arbuckle 69kV"
+    ],
+    "terminal_ids": [
+      257
+    ],
+    "voltage_kv": 69
+  },
+  "348": {
+    "substations": [
+      "Branch"
+    ],
+    "terminals": [
+      "Branch-Helberg"
+    ],
+    "terminal_ids": [
+      262
+    ],
+    "voltage_kv": 69
+  },
+  "1200": {
+    "substations": [
+      "Branch",
+      "VBI"
+    ],
+    "terminals": [
+      "VBI-Branch",
+      "Branch-VBI"
+    ],
+    "terminal_ids": [
+      263,
+      264
+    ],
+    "voltage_kv": 161
+  },
+  "1199": {
+    "substations": [
+      "Branch"
+    ],
+    "terminals": [
+      "Branch-Magazine"
+    ],
+    "terminal_ids": [
+      266
+    ],
+    "voltage_kv": 161
+  },
+  "1460": {
+    "substations": [
+      "Caney Creek"
+    ],
+    "terminals": [
+      "Caney Creek-Marietta"
+    ],
+    "terminal_ids": [
+      268
+    ],
+    "voltage_kv": 138
+  },
+  "1514": {
+    "substations": [
+      "Grant County",
+      "Renfrow"
+    ],
+    "terminals": [
+      "Grant County-Renfrow",
+      "Renfrow-Grant County"
+    ],
+    "terminal_ids": [
+      269,
+      293
+    ],
+    "voltage_kv": 138
+  },
+  "1439": {
+    "substations": [
+      "Grant County"
+    ],
+    "terminals": [
+      "Grant County-NE Enid"
+    ],
+    "terminal_ids": [
+      270
+    ],
+    "voltage_kv": 69
+  },
+  "1542": {
+    "substations": [
+      "Border"
+    ],
+    "terminals": [
+      "Border-Tuco"
+    ],
+    "terminal_ids": [
+      273
+    ],
+    "voltage_kv": 345
+  },
+  "1452": {
+    "substations": [
+      "Carter County",
+      "Ratliff"
+    ],
+    "terminals": [
+      "Carter County-Ratliff",
+      "Ratliff-Carter County"
+    ],
+    "terminal_ids": [
+      274,
+      369
+    ],
+    "voltage_kv": 138
+  },
+  "1455": {
+    "substations": [
+      "Carter County",
+      "Healdton Tap"
+    ],
+    "terminals": [
+      "Carter County-Healdton Tap",
+      "Healdton Tap-Carter County"
+    ],
+    "terminal_ids": [
+      276,
+      429
+    ],
+    "voltage_kv": 138
+  },
+  "1453": {
+    "substations": [
+      "Carter County"
+    ],
+    "terminals": [
+      "Carter County-Origin*"
+    ],
+    "terminal_ids": [
+      277
+    ],
+    "voltage_kv": 138
+  },
+  "285": {
+    "substations": [
+      "General Motors",
+      "Oak Creek"
+    ],
+    "terminals": [
+      "Oak Creek-General Motors",
+      "General Motors-Oak Creek"
+    ],
+    "terminal_ids": [
+      278,
+      467
+    ],
+    "voltage_kv": 138
+  },
+  "324": {
+    "substations": [
+      "Hollywood",
+      "Oak Creek"
+    ],
+    "terminals": [
+      "Oak Creek-Hollywood",
+      "Hollywood-Oak Creek"
+    ],
+    "terminal_ids": [
+      279,
+      302
+    ],
+    "voltage_kv": 138
+  },
+  "1662": {
+    "substations": [
+      "DeGrasse",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-DeGrasse Line 1",
+      "DeGrasse-WWD EHV Line 1"
+    ],
+    "terminal_ids": [
+      280,
+      490
+    ],
+    "voltage_kv": 345
+  },
+  "1663": {
+    "substations": [
+      "DeGrasse",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-DeGrasse Line 2",
+      "DeGrasse-WWD EHV Line 2"
+    ],
+    "terminal_ids": [
+      281,
+      491
+    ],
+    "voltage_kv": 345
+  },
+  "1365": {
+    "substations": [
+      "Washington Park"
+    ],
+    "terminals": [
+      "Washington Park-Park Place"
+    ],
+    "terminal_ids": [
+      282
+    ],
+    "voltage_kv": 138
+  },
+  "1366": {
+    "substations": [
+      "Washington Park"
+    ],
+    "terminals": [
+      "Washington Park-Reno"
+    ],
+    "terminal_ids": [
+      283
+    ],
+    "voltage_kv": 138
+  },
+  "1471": {
+    "substations": [
+      "Beaver County"
+    ],
+    "terminals": [
+      "Beaver County-Hitchland Line 1"
+    ],
+    "terminal_ids": [
+      284
+    ],
+    "voltage_kv": 345
+  },
+  "1469": {
+    "substations": [
+      "Beaver County"
+    ],
+    "terminals": [
+      "Beaver County-Hitchland Line 2"
+    ],
+    "terminal_ids": [
+      285
+    ],
+    "voltage_kv": 345
+  },
+  "1544": {
+    "substations": [
+      "Badger",
+      "Beaver County"
+    ],
+    "terminals": [
+      "Beaver County-Badger Line 1",
+      "Badger-Beaver County Line 1"
+    ],
+    "terminal_ids": [
+      286,
+      397
+    ],
+    "voltage_kv": 345
+  },
+  "1473": {
+    "substations": [
+      "Beaver County"
+    ],
+    "terminals": [
+      "Beaver County-Balko*"
+    ],
+    "terminal_ids": [
+      288
+    ],
+    "voltage_kv": 345
+  },
+  "1472": {
+    "substations": [
+      "Beaver County"
+    ],
+    "terminals": [
+      "Beaver County-Palo Duro*"
+    ],
+    "terminal_ids": [
+      289
+    ],
+    "voltage_kv": 345
+  },
+  "1607": {
+    "substations": [
+      "Renfrow"
+    ],
+    "terminals": [
+      "Renfrow-Viola"
+    ],
+    "terminal_ids": [
+      291
+    ],
+    "voltage_kv": 345
+  },
+  "1609": {
+    "substations": [
+      "Renfrow",
+      "Road Runner"
+    ],
+    "terminals": [
+      "Renfrow-Road Runner",
+      "Road Runner-Renfrow"
+    ],
+    "terminal_ids": [
+      292,
+      442
+    ],
+    "voltage_kv": 138
+  },
+  "1436": {
+    "substations": [
+      "Renfrow"
+    ],
+    "terminals": [
+      "Renfrow-Wakita"
+    ],
+    "terminal_ids": [
+      294
+    ],
+    "voltage_kv": 138
+  },
+  "1639": {
+    "substations": [
+      "Lincoln County",
+      "Warwick"
+    ],
+    "terminals": [
+      "Lincoln County-Warwick",
+      "Warwick-LincolnCounty"
+    ],
+    "terminal_ids": [
+      297,
+      411
+    ],
+    "voltage_kv": 138
+  },
+  "1224": {
+    "substations": [
+      "Lincoln County"
+    ],
+    "terminals": [
+      "Lincoln County-Rock Creek"
+    ],
+    "terminal_ids": [
+      298
+    ],
+    "voltage_kv": 138
+  },
+  "1039": {
+    "substations": [
+      "Hollywood",
+      "Pleasant Valley"
+    ],
+    "terminals": [
+      "Pleasant Valley-Hollywood",
+      "Hollywood-Pleasant Valley"
+    ],
+    "terminal_ids": [
+      299,
+      300
+    ],
+    "voltage_kv": 138
+  },
+  "993": {
+    "substations": [
+      "Draper",
+      "Hollywood"
+    ],
+    "terminals": [
+      "Hollywood-Draper/Franklin",
+      "Draper-Franklin/Hollywood"
+    ],
+    "terminal_ids": [
+      301,
+      303
+    ],
+    "voltage_kv": 138
+  },
+  "1464": {
+    "substations": [
+      "Tatonga"
+    ],
+    "terminals": [
+      "Tatonga-Mammoth Plains*"
+    ],
+    "terminal_ids": [
+      305
+    ],
+    "voltage_kv": 345
+  },
+  "1618": {
+    "substations": [
+      "Tatonga"
+    ],
+    "terminals": [
+      "Tatonga-Seiling*"
+    ],
+    "terminal_ids": [
+      306
+    ],
+    "voltage_kv": 345
+  },
+  "1494": {
+    "substations": [
+      "Open Sky",
+      "Ranch Road"
+    ],
+    "terminals": [
+      "Ranch Road-Open Sky",
+      "Open Sky-Ranch Rd"
+    ],
+    "terminal_ids": [
+      307,
+      342
+    ],
+    "voltage_kv": 345
+  },
+  "1486": {
+    "substations": [
+      "Ranch Road"
+    ],
+    "terminals": [
+      "Ranch Road-Lamb Energy"
+    ],
+    "terminal_ids": [
+      308
+    ],
+    "voltage_kv": 345
+  },
+  "1475": {
+    "substations": [
+      "Northwest"
+    ],
+    "terminals": [
+      "Northwest Transformer 4 (345-138kV)"
+    ],
+    "terminal_ids": [
+      310
+    ],
+    "voltage_kv": 345
+  },
+  "1441": {
+    "substations": [
+      "Chikaskia",
+      "Coyote"
+    ],
+    "terminals": [
+      "Chikaskia-Coyote",
+      "Coyote-Chikaskia"
+    ],
+    "terminal_ids": [
+      311,
+      312
+    ],
+    "voltage_kv": 138
+  },
+  "1610": {
+    "substations": [
+      "Coyote",
+      "Road Runner"
+    ],
+    "terminals": [
+      "Coyote-Road Runner",
+      "Road Runner-Coyote"
+    ],
+    "terminal_ids": [
+      313,
+      441
+    ],
+    "voltage_kv": 138
+  },
+  "1026": {
+    "substations": [
+      "Massard",
+      "VBI"
+    ],
+    "terminals": [
+      "VBI-Massard",
+      "Massard-VBI"
+    ],
+    "terminal_ids": [
+      314,
+      322
+    ],
+    "voltage_kv": 161
+  },
+  "236": {
+    "substations": [
+      "Ardmore",
+      "Harris St"
+    ],
+    "terminals": [
+      "Ardmore-Harris St",
+      "Harris St-Ardmore"
+    ],
+    "terminal_ids": [
+      316,
+      324
+    ],
+    "voltage_kv": 69
+  },
+  "338": {
+    "substations": [
+      "Ardmore",
+      "Chickasaw"
+    ],
+    "terminals": [
+      "Ardmore-Chickasaw",
+      "Chickasaw-Ardmore"
+    ],
+    "terminal_ids": [
+      318,
+      371
+    ],
+    "voltage_kv": 69
+  },
+  "575": {
+    "substations": [
+      "Ardmore"
+    ],
+    "terminals": [
+      "Ardmore-Rocky Point"
+    ],
+    "terminal_ids": [
+      319
+    ],
+    "voltage_kv": 69
+  },
+  "1000": {
+    "substations": [
+      "Massard"
+    ],
+    "terminals": [
+      "Massard-Barling"
+    ],
+    "terminal_ids": [
+      323
+    ],
+    "voltage_kv": 161
+  },
+  "487": {
+    "substations": [
+      "Chickasaw",
+      "Harris St"
+    ],
+    "terminals": [
+      "Harris St-Chickasaw",
+      "Chickasaw-Harris St"
+    ],
+    "terminal_ids": [
+      325,
+      365
+    ],
+    "voltage_kv": 69
+  },
+  "0": {
+    "substations": [
+      "Council",
+      "Gracemont",
+      "Jollyville",
+      "Mustang",
+      "Otter",
+      "Rebar",
+      "Sooner",
+      "Woodward"
+    ],
+    "terminals": [
+      "Mustang Solar South",
+      "Council 4526",
+      "Council 4529",
+      "Mustang Solar North 1 (West)",
+      "Mustang Solar North 2 (East)",
+      "Woodward PST (Source)",
+      "Woodward PST (Load)",
+      "Sooner-Thunder Ranch Wind*",
+      "Gracemont-Chisholm",
+      "Otter Solar 41",
+      "Otter Solar 42",
+      "Rebar Transformer 3 (138-12.5kV)",
+      "Mustang Unit 8,9",
+      "Mustang Unit 10,11",
+      "Mustang Unit 12",
+      "Otter 5341",
+      "Otter 5342",
+      "Jollyville Solar"
+    ],
+    "terminal_ids": [
+      326,
+      327,
+      328,
+      344,
+      345,
+      402,
+      403,
+      414,
+      415,
+      416,
+      417,
+      419,
+      422,
+      423,
+      424,
+      496,
+      497,
+      529
+    ],
+    "voltage_kv": 480
+  },
+  "907": {
+    "substations": [
+      "Windfarm SS"
+    ],
+    "terminals": [
+      "Windfarm SS-Mooreland"
+    ],
+    "terminal_ids": [
+      329
+    ],
+    "voltage_kv": 138
+  },
+  "726": {
+    "substations": [
+      "Windfarm SS"
+    ],
+    "terminals": [
+      "Windfarm SS-FPL Wind*"
+    ],
+    "terminal_ids": [
+      331
+    ],
+    "voltage_kv": 138
+  },
+  "1458": {
+    "substations": [
+      "Breckinridge"
+    ],
+    "terminals": [
+      "Breckinridge-NE Enid"
+    ],
+    "terminal_ids": [
+      333
+    ],
+    "voltage_kv": 138
+  },
+  "1457": {
+    "substations": [
+      "Breckinridge"
+    ],
+    "terminals": [
+      "Breckinridge-Osage"
+    ],
+    "terminal_ids": [
+      334
+    ],
+    "voltage_kv": 138
+  },
+  "1492": {
+    "substations": [
+      "Breckinridge",
+      "Plainsmen"
+    ],
+    "terminals": [
+      "Breckinridge-Plainsmen",
+      "Plainsmen-Breckinridge"
+    ],
+    "terminal_ids": [
+      335,
+      354
+    ],
+    "voltage_kv": 138
+  },
+  "1493": {
+    "substations": [
+      "Breckinridge"
+    ],
+    "terminals": [
+      "Breckinridge-Prairie Wind*"
+    ],
+    "terminal_ids": [
+      336
+    ],
+    "voltage_kv": 138
+  },
+  "1459": {
+    "substations": [
+      "Breckinridge"
+    ],
+    "terminals": [
+      "Breckinridge-South 4th"
+    ],
+    "terminal_ids": [
+      337
+    ],
+    "voltage_kv": 138
+  },
+  "979": {
+    "substations": [
+      "Oak Grove"
+    ],
+    "terminals": [
+      "Oak Grove-Drumright"
+    ],
+    "terminal_ids": [
+      338
+    ],
+    "voltage_kv": 69
+  },
+  "1496": {
+    "substations": [
+      "Open Sky"
+    ],
+    "terminals": [
+      "Open Sky-Kay Wind*"
+    ],
+    "terminal_ids": [
+      340
+    ],
+    "voltage_kv": 345
+  },
+  "1495": {
+    "substations": [
+      "Open Sky"
+    ],
+    "terminals": [
+      "Open Sky-Rose Hill"
+    ],
+    "terminal_ids": [
+      341
+    ],
+    "voltage_kv": 345
+  },
+  "1565": {
+    "substations": [
+      "Muskogee",
+      "Warner"
+    ],
+    "terminals": [
+      "Muskogee-Warner",
+      "Warner-Muskogee"
+    ],
+    "terminal_ids": [
+      343,
+      392
+    ],
+    "voltage_kv": 69
+  },
+  "1505": {
+    "substations": [
+      "Honey Creek"
+    ],
+    "terminals": [
+      "Honey Creek-Arbuckle"
+    ],
+    "terminal_ids": [
+      349
+    ],
+    "voltage_kv": 138
+  },
+  "1507": {
+    "substations": [
+      "Honey Creek"
+    ],
+    "terminals": [
+      "Honey Creek-Arbuckle Mtn Wind*"
+    ],
+    "terminal_ids": [
+      351
+    ],
+    "voltage_kv": 138
+  },
+  "1509": {
+    "substations": [
+      "Fairmont",
+      "Plainsmen"
+    ],
+    "terminals": [
+      "Plainsmen-Fairmont",
+      "Fairmont-Plainsmen"
+    ],
+    "terminal_ids": [
+      355,
+      356
+    ],
+    "voltage_kv": 138
+  },
+  "1525": {
+    "substations": [
+      "Renfrow"
+    ],
+    "terminals": [
+      "Renfrow-Saunders Wind*"
+    ],
+    "terminal_ids": [
+      358
+    ],
+    "voltage_kv": 345
+  },
+  "1606": {
+    "substations": [
+      "Mathewson",
+      "Redington"
+    ],
+    "terminals": [
+      "Mathewson-Redington",
+      "Redington-Mathewson"
+    ],
+    "terminal_ids": [
+      359,
+      449
+    ],
+    "voltage_kv": 345
+  },
+  "90": {
+    "substations": [
+      "Howe Int"
+    ],
+    "terminals": [
+      "Howe Int-Midland/Red Oak"
+    ],
+    "terminal_ids": [
+      360
+    ],
+    "voltage_kv": 69
+  },
+  "807": {
+    "substations": [
+      "Howe Int",
+      "Tarby"
+    ],
+    "terminals": [
+      "Howe Int-Tarby 6,8",
+      "Tarby 6-Howe Interconnection"
+    ],
+    "terminal_ids": [
+      361,
+      465
+    ],
+    "voltage_kv": 69
+  },
+  "1526": {
+    "substations": [
+      "Paoli",
+      "Prairie Point"
+    ],
+    "terminals": [
+      "Paoli-Prairie Point",
+      "Prairie Point-Paoli"
+    ],
+    "terminal_ids": [
+      362,
+      376
+    ],
+    "voltage_kv": 138
+  },
+  "1030": {
+    "substations": [
+      "Chickasaw"
+    ],
+    "terminals": [
+      "Chickasaw-Total Petroleum"
+    ],
+    "terminal_ids": [
+      364
+    ],
+    "voltage_kv": 138
+  },
+  "1501": {
+    "substations": [
+      "Cimarron",
+      "Mathewson"
+    ],
+    "terminals": [
+      "Mathewson-Cimarron Line 2",
+      "Cimarron-Mathewson Line 2"
+    ],
+    "terminal_ids": [
+      367,
+      368
+    ],
+    "voltage_kv": 345
+  },
+  "1527": {
+    "substations": [
+      "Prairie Point",
+      "Ratliff"
+    ],
+    "terminals": [
+      "Ratliff-Prairie Point",
+      "Prairie Point-Ratliff"
+    ],
+    "terminal_ids": [
+      370,
+      377
+    ],
+    "voltage_kv": 138
+  },
+  "1429": {
+    "substations": [
+      "Maud Tap"
+    ],
+    "terminals": [
+      "Maud Tap-Earlsboro"
+    ],
+    "terminal_ids": [
+      373
+    ],
+    "voltage_kv": 138
+  },
+  "1518": {
+    "substations": [
+      "Lula",
+      "South Ada"
+    ],
+    "terminals": [
+      "Lula-South Ada",
+      "South Ada-Lula"
+    ],
+    "terminal_ids": [
+      374,
+      387
+    ],
+    "voltage_kv": 138
+  },
+  "1074": {
+    "substations": [
+      "Lula"
+    ],
+    "terminals": [
+      "Lula Transformer 1 (138-69kV)"
+    ],
+    "terminal_ids": [
+      375
+    ],
+    "voltage_kv": 138
+  },
+  "1534": {
+    "substations": [
+      "Roman Nose"
+    ],
+    "terminals": [
+      "Roman Nose-El Reno"
+    ],
+    "terminal_ids": [
+      378
+    ],
+    "voltage_kv": 138
+  },
+  "1646": {
+    "substations": [
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Guthrie SW*"
+    ],
+    "terminal_ids": [
+      380
+    ],
+    "voltage_kv": 345
+  },
+  "186": {
+    "substations": [
+      "Park Lane"
+    ],
+    "terminals": [
+      "Park Lane-Arbuckle"
+    ],
+    "terminal_ids": [
+      381
+    ],
+    "voltage_kv": 138
+  },
+  "1517": {
+    "substations": [
+      "Park Lane",
+      "South Ada"
+    ],
+    "terminals": [
+      "Park Lane-South Ada",
+      "South Ada-Park Lane"
+    ],
+    "terminal_ids": [
+      383,
+      386
+    ],
+    "voltage_kv": 138
+  },
+  "1099": {
+    "substations": [
+      "Park Lane"
+    ],
+    "terminals": [
+      "Park Lane Transformer 1 (138-69kV)"
+    ],
+    "terminal_ids": [
+      384
+    ],
+    "voltage_kv": 138
+  },
+  "1100": {
+    "substations": [
+      "Park Lane"
+    ],
+    "terminals": [
+      "Park Lane Transformer 2 (138-69kV)"
+    ],
+    "terminal_ids": [
+      385
+    ],
+    "voltage_kv": 138
+  },
+  "1566": {
+    "substations": [
+      "Five Tribes",
+      "Warner"
+    ],
+    "terminals": [
+      "Warner-Five Tribes",
+      "Five Tribes-Warner"
+    ],
+    "terminal_ids": [
+      390,
+      396
+    ],
+    "voltage_kv": 69
+  },
+  "1678": {
+    "substations": [
+      "Warner"
+    ],
+    "terminals": [
+      "Warner-Moonshine Rd"
+    ],
+    "terminal_ids": [
+      391
+    ],
+    "voltage_kv": 69
+  },
+  "1560": {
+    "substations": [
+      "Ranch Road"
+    ],
+    "terminals": [
+      "Ranch Road-Frontier Wind*",
+      "Ranch Road-Frontier II Wind"
+    ],
+    "terminal_ids": [
+      393,
+      535
+    ],
+    "voltage_kv": 345
+  },
+  "496": {
+    "substations": [
+      "Five Tribes"
+    ],
+    "terminals": [
+      "Five Tribes-Agency"
+    ],
+    "terminal_ids": [
+      394
+    ],
+    "voltage_kv": 69
+  },
+  "1675": {
+    "substations": [
+      "Five Tribes"
+    ],
+    "terminals": [
+      "Five Tribes-Three Rivers"
+    ],
+    "terminal_ids": [
+      395
+    ],
+    "voltage_kv": 161
+  },
+  "1547": {
+    "substations": [
+      "Badger"
+    ],
+    "terminals": [
+      "Badger-Woodward EHV Line 2"
+    ],
+    "terminal_ids": [
+      400
+    ],
+    "voltage_kv": 345
+  },
+  "1548": {
+    "substations": [
+      "Badger"
+    ],
+    "terminals": [
+      "Badger-Blue Stem*"
+    ],
+    "terminal_ids": [
+      401
+    ],
+    "voltage_kv": 345
+  },
+  "1445": {
+    "substations": [
+      "Maud Tap"
+    ],
+    "terminals": [
+      "Maud Tap-Cornville"
+    ],
+    "terminal_ids": [
+      404
+    ],
+    "voltage_kv": 138
+  },
+  "520": {
+    "substations": [
+      "Maud Tap"
+    ],
+    "terminals": [
+      "Maud Tap-Fixico"
+    ],
+    "terminal_ids": [
+      405
+    ],
+    "voltage_kv": 69
+  },
+  "1288": {
+    "substations": [
+      "Chigley",
+      "Paoli"
+    ],
+    "terminals": [
+      "Paoli-Chigley",
+      "Chigley-Paoli"
+    ],
+    "terminal_ids": [
+      406,
+      457
+    ],
+    "voltage_kv": 138
+  },
+  "1561": {
+    "substations": [
+      "Roman Nose"
+    ],
+    "terminals": [
+      "Roman Nose-Darlington"
+    ],
+    "terminal_ids": [
+      409
+    ],
+    "voltage_kv": 138
+  },
+  "1582": {
+    "substations": [
+      "Tryon",
+      "Warwick"
+    ],
+    "terminals": [
+      "Warwick-Tryon",
+      "Tryon-Warwick"
+    ],
+    "terminal_ids": [
+      412,
+      455
+    ],
+    "voltage_kv": 138
+  },
+  "1630": {
+    "substations": [
+      "Fort Smith"
+    ],
+    "terminals": [
+      "Fort Smith Transformer 2 (500-161kV)"
+    ],
+    "terminal_ids": [
+      413
+    ],
+    "voltage_kv": 500
+  },
+  "1599": {
+    "substations": [
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang Unit 6,7"
+    ],
+    "terminal_ids": [
+      421
+    ],
+    "voltage_kv": 69
+  },
+  "679": {
+    "substations": [
+      "Danforth",
+      "Memorial"
+    ],
+    "terminals": [
+      "Memorial-Danforth",
+      "Danforth-Memorial"
+    ],
+    "terminal_ids": [
+      427,
+      428
+    ],
+    "voltage_kv": 138
+  },
+  "1428": {
+    "substations": [
+      "Fixico"
+    ],
+    "terminals": [
+      "Fixico-Earlsboro/Weleetka(AEP)"
+    ],
+    "terminal_ids": [
+      430
+    ],
+    "voltage_kv": 138
+  },
+  "616": {
+    "substations": [
+      "Mustang"
+    ],
+    "terminals": [
+      "Mustang-Dayton"
+    ],
+    "terminal_ids": [
+      433
+    ],
+    "voltage_kv": 138
+  },
+  "1621": {
+    "substations": [
+      "Tatonga",
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV-Tatonga Line 2",
+      "Tatonga-Woodward EHV L2"
+    ],
+    "terminal_ids": [
+      434,
+      437
+    ],
+    "voltage_kv": 345
+  },
+  "1503": {
+    "substations": [
+      "Mathewson",
+      "Tatonga"
+    ],
+    "terminals": [
+      "Tatonga-Mathewson L2",
+      "Mathewson-Tatonga L2"
+    ],
+    "terminal_ids": [
+      435,
+      436
+    ],
+    "voltage_kv": 345
+  },
+  "1232": {
+    "substations": [
+      "Caney Creek",
+      "Russet"
+    ],
+    "terminals": [
+      "Caney Creek-Russett",
+      "Russet-Caney Creek"
+    ],
+    "terminal_ids": [
+      438,
+      484
+    ],
+    "voltage_kv": 138
+  },
+  "1623": {
+    "substations": [
+      "Spring Valley",
+      "Stillwater"
+    ],
+    "terminals": [
+      "Spring Valley-Stillwater",
+      "Stillwater-Spring Valley"
+    ],
+    "terminal_ids": [
+      439,
+      472
+    ],
+    "voltage_kv": 138
+  },
+  "1591": {
+    "substations": [
+      "Spring Valley",
+      "Tryon"
+    ],
+    "terminals": [
+      "Spring Valley-Tryon",
+      "Tryon-Spring Valley"
+    ],
+    "terminal_ids": [
+      440,
+      454
+    ],
+    "voltage_kv": 138
+  },
+  "1611": {
+    "substations": [
+      "Road Runner"
+    ],
+    "terminals": [
+      "Road Runner-Rock Falls Wind*"
+    ],
+    "terminal_ids": [
+      443
+    ],
+    "voltage_kv": 138
+  },
+  "1622": {
+    "substations": [
+      "Cushing Tap",
+      "Spring Valley"
+    ],
+    "terminals": [
+      "Spring Valley-Cushing Tap",
+      "Cushing Tap-Spring Valley"
+    ],
+    "terminal_ids": [
+      444,
+      460
+    ],
+    "voltage_kv": 138
+  },
+  "1530": {
+    "substations": [
+      "Tinker 6"
+    ],
+    "terminals": [
+      "Tinker 6-Tinker 4"
+    ],
+    "terminal_ids": [
+      445
+    ],
+    "voltage_kv": 138
+  },
+  "1531": {
+    "substations": [
+      "Tinker 5",
+      "Tinker 6"
+    ],
+    "terminals": [
+      "Tinker 6-Tinker 5",
+      "Tinker 5-Tinker 6"
+    ],
+    "terminal_ids": [
+      446,
+      452
+    ],
+    "voltage_kv": 138
+  },
+  "1604": {
+    "substations": [
+      "Redington"
+    ],
+    "terminals": [
+      "Redington-Red Dirt Wind*"
+    ],
+    "terminal_ids": [
+      447
+    ],
+    "voltage_kv": 345
+  },
+  "479": {
+    "substations": [
+      "Draper",
+      "Tinker 5"
+    ],
+    "terminals": [
+      "Tinker 5-Draper/SE 15th St",
+      "Draper - SE15/Tinker 5"
+    ],
+    "terminal_ids": [
+      451,
+      508
+    ],
+    "voltage_kv": 138
+  },
+  "1640": {
+    "substations": [
+      "Coyote"
+    ],
+    "terminals": [
+      "Coyote-Bluff Creek"
+    ],
+    "terminal_ids": [
+      456
+    ],
+    "voltage_kv": 138
+  },
+  "1540": {
+    "substations": [
+      "Cushing Tap"
+    ],
+    "terminals": [
+      "Cushing Tap-Greenwood 69kV"
+    ],
+    "terminal_ids": [
+      458
+    ],
+    "voltage_kv": 69
+  },
+  "1197": {
+    "substations": [
+      "Ketch"
+    ],
+    "terminals": [
+      "Ketch-Skyline"
+    ],
+    "terminal_ids": [
+      462
+    ],
+    "voltage_kv": 138
+  },
+  "1638": {
+    "substations": [
+      "Lincoln County"
+    ],
+    "terminals": [
+      "Lincoln County-Meeker (WFEC)"
+    ],
+    "terminal_ids": [
+      463
+    ],
+    "voltage_kv": 138
+  },
+  "571": {
+    "substations": [
+      "Reno",
+      "Sunnylane"
+    ],
+    "terminals": [
+      "Reno-Sunnylane",
+      "Sunnylane-Reno"
+    ],
+    "terminal_ids": [
+      464,
+      517
+    ],
+    "voltage_kv": 69
+  },
+  "375": {
+    "substations": [
+      "Woodward"
+    ],
+    "terminals": [
+      "Woodward-WFEC Woodward"
+    ],
+    "terminal_ids": [
+      466
+    ],
+    "voltage_kv": 69
+  },
+  "1381": {
+    "substations": [
+      "Hennessey"
+    ],
+    "terminals": [
+      "Hennessey-Dover (WFEC)"
+    ],
+    "terminal_ids": [
+      468
+    ],
+    "voltage_kv": 138
+  },
+  "428": {
+    "substations": [
+      "McElroy"
+    ],
+    "terminals": [
+      "McElroy-Stillwater"
+    ],
+    "terminal_ids": [
+      469
+    ],
+    "voltage_kv": 138
+  },
+  "1528": {
+    "substations": [
+      "Prairie Point"
+    ],
+    "terminals": [
+      "Prairie Point-Pernell (AEP)"
+    ],
+    "terminal_ids": [
+      470
+    ],
+    "voltage_kv": 138
+  },
+  "771": {
+    "substations": [
+      "Ratliff"
+    ],
+    "terminals": [
+      "Ratliff Transformer 2"
+    ],
+    "terminal_ids": [
+      471
+    ],
+    "voltage_kv": 138
+  },
+  "1397": {
+    "substations": [
+      "Cushing Tap"
+    ],
+    "terminals": [
+      "Cushing Tap Transformer 3"
+    ],
+    "terminal_ids": [
+      473
+    ],
+    "voltage_kv": 69
+  },
+  "1490": {
+    "substations": [
+      "Paoli"
+    ],
+    "terminals": [
+      "Paoli Transformer 1 (138-69kV)"
+    ],
+    "terminal_ids": [
+      474
+    ],
+    "voltage_kv": 138
+  },
+  "1529": {
+    "substations": [
+      "Chikaskia"
+    ],
+    "terminals": [
+      "Chikaskia Transformer 2 (138-69kV)"
+    ],
+    "terminal_ids": [
+      476
+    ],
+    "voltage_kv": 138
+  },
+  "1592": {
+    "substations": [
+      "Classen",
+      "Crosstown"
+    ],
+    "terminals": [
+      "Classen-Crosstown",
+      "Crosstown-Classen"
+    ],
+    "terminal_ids": [
+      477,
+      481
+    ],
+    "voltage_kv": 138
+  },
+  "1568": {
+    "substations": [
+      "Bodle",
+      "Butterfield"
+    ],
+    "terminals": [
+      "Bodle-Butterfield",
+      "Butterfield-Bodle"
+    ],
+    "terminal_ids": [
+      479,
+      498
+    ],
+    "voltage_kv": 138
+  },
+  "1541": {
+    "substations": [
+      "Border"
+    ],
+    "terminals": [
+      "Border-North Rim Wind*"
+    ],
+    "terminal_ids": [
+      480
+    ],
+    "voltage_kv": 345
+  },
+  "1593": {
+    "substations": [
+      "Crosstown"
+    ],
+    "terminals": [
+      "Crosstown-Trosper"
+    ],
+    "terminal_ids": [
+      482
+    ],
+    "voltage_kv": 138
+  },
+  "71": {
+    "substations": [
+      "Paoli"
+    ],
+    "terminals": [
+      "Paoli-Etowah"
+    ],
+    "terminal_ids": [
+      483
+    ],
+    "voltage_kv": 69
+  },
+  "1186": {
+    "substations": [
+      "Trosper"
+    ],
+    "terminals": [
+      "Trosper-Reno"
+    ],
+    "terminal_ids": [
+      485
+    ],
+    "voltage_kv": 138
+  },
+  "1391": {
+    "substations": [
+      "Woodward EHV"
+    ],
+    "terminals": [
+      "Woodward EHV Transformer 3 (345-138kV)"
+    ],
+    "terminal_ids": [
+      486
+    ],
+    "voltage_kv": 345
+  },
+  "1648": {
+    "substations": [
+      "DeGrasse"
+    ],
+    "terminals": [
+      "DeGrasse-Knobhill"
+    ],
+    "terminal_ids": [
+      487
+    ],
+    "voltage_kv": 138
+  },
+  "1664": {
+    "substations": [
+      "DeGrasse"
+    ],
+    "terminals": [
+      "DeGrasse-Thistle Line 1"
+    ],
+    "terminal_ids": [
+      488
+    ],
+    "voltage_kv": 345
+  },
+  "1665": {
+    "substations": [
+      "DeGrasse"
+    ],
+    "terminals": [
+      "DeGrasse-Thistle Line 2"
+    ],
+    "terminal_ids": [
+      489
+    ],
+    "voltage_kv": 345
+  },
+  "1661": {
+    "substations": [
+      "DeGrasse"
+    ],
+    "terminals": [
+      "DeGrasse Transformer 3 (345-138)"
+    ],
+    "terminal_ids": [
+      492
+    ],
+    "voltage_kv": 345
+  },
+  "1653": {
+    "substations": [
+      "Otter"
+    ],
+    "terminals": [
+      "Otter-Armadillo Flats Wind*"
+    ],
+    "terminal_ids": [
+      493
+    ],
+    "voltage_kv": 138
+  },
+  "1651": {
+    "substations": [
+      "Otter"
+    ],
+    "terminals": [
+      "Otter-Cow Creek"
+    ],
+    "terminal_ids": [
+      494
+    ],
+    "voltage_kv": 138
+  },
+  "1652": {
+    "substations": [
+      "Otter"
+    ],
+    "terminals": [
+      "Otter-Woodring"
+    ],
+    "terminal_ids": [
+      495
+    ],
+    "voltage_kv": 138
+  },
+  "1567": {
+    "substations": [
+      "Butterfield"
+    ],
+    "terminals": [
+      "Butterfield-Colbert"
+    ],
+    "terminal_ids": [
+      500
+    ],
+    "voltage_kv": 138
+  },
+  "526": {
+    "substations": [
+      "Boyd"
+    ],
+    "terminals": [
+      "Boyd-Pleasant Valley"
+    ],
+    "terminal_ids": [
+      501
+    ],
+    "voltage_kv": 138
+  },
+  "1055": {
+    "substations": [
+      "Draper Lake"
+    ],
+    "terminals": [
+      "Draper Transformer 2 (345-138)"
+    ],
+    "terminal_ids": [
+      503
+    ],
+    "voltage_kv": 345
+  },
+  "552": {
+    "substations": [
+      "Draper Lake"
+    ],
+    "terminals": [
+      "Draper Transformer 3 (345-138)"
+    ],
+    "terminal_ids": [
+      504
+    ],
+    "voltage_kv": 345
+  },
+  "281": {
+    "substations": [
+      "Draper Lake"
+    ],
+    "terminals": [
+      "Draper Transformer 4 (345-138)"
+    ],
+    "terminal_ids": [
+      505
+    ],
+    "voltage_kv": 345
+  },
+  "201": {
+    "substations": [
+      "Draper Lake",
+      "General Motors"
+    ],
+    "terminals": [
+      "Draper-GM",
+      "General Motors-Draper"
+    ],
+    "terminal_ids": [
+      506,
+      527
+    ],
+    "voltage_kv": 138
+  },
+  "812": {
+    "substations": [
+      "Draper Lake"
+    ],
+    "terminals": [
+      "Draper-Cedar Lane/Wilkinson"
+    ],
+    "terminal_ids": [
+      507
+    ],
+    "voltage_kv": 138
+  },
+  "1575": {
+    "substations": [
+      "Arcadia",
+      "Redbud"
+    ],
+    "terminals": [
+      "Redbud-Arcadia 3",
+      "Arcadia-Redbud Line 3"
+    ],
+    "terminal_ids": [
+      509,
+      510
+    ],
+    "voltage_kv": 345
+  },
+  "1647": {
+    "substations": [
+      "Knobhill"
+    ],
+    "terminals": [
+      "Knobhill-Noel Line 2"
+    ],
+    "terminal_ids": [
+      511
+    ],
+    "voltage_kv": 138
+  },
+  "1420": {
+    "substations": [
+      "Maud Tap"
+    ],
+    "terminals": [
+      "Maud Tap-Forest Hill"
+    ],
+    "terminal_ids": [
+      514
+    ],
+    "voltage_kv": 138
+  },
+  "1335": {
+    "substations": [
+      "Helberg"
+    ],
+    "terminals": [
+      "Helberg-VBI"
+    ],
+    "terminal_ids": [
+      515
+    ],
+    "voltage_kv": 161
+  },
+  "790": {
+    "substations": [
+      "Oak Creek"
+    ],
+    "terminals": [
+      "Oak Creek-Discovery"
+    ],
+    "terminal_ids": [
+      516
+    ],
+    "voltage_kv": 138
+  },
+  "1725": {
+    "substations": [
+      "Johnston County"
+    ],
+    "terminals": [
+      "Johnston County-Diamond Spring Wind*"
+    ],
+    "terminal_ids": [
+      518
+    ],
+    "voltage_kv": 345
+  },
+  "1723": {
+    "substations": [
+      "Pintail"
+    ],
+    "terminals": [
+      "Pintail-King Plains Wind*"
+    ],
+    "terminal_ids": [
+      519
+    ],
+    "voltage_kv": 345
+  },
+  "1727": {
+    "substations": [
+      "Badger"
+    ],
+    "terminals": [
+      "Badger-Ponderosa Wind*"
+    ],
+    "terminal_ids": [
+      522
+    ],
+    "voltage_kv": 345
+  },
+  "1735": {
+    "substations": [
+      "Cleo Corner"
+    ],
+    "terminals": [
+      "Cleo Corner-Imo"
+    ],
+    "terminal_ids": [
+      523
+    ],
+    "voltage_kv": 138
+  },
+  "354": {
+    "substations": [
+      "Cushing Tap"
+    ],
+    "terminals": [
+      "Cushing Tap-Drumright"
+    ],
+    "terminal_ids": [
+      524
+    ],
+    "voltage_kv": 69
+  },
+  "1730": {
+    "substations": [
+      "Gateway"
+    ],
+    "terminals": [
+      "Gateway-Stonewall"
+    ],
+    "terminal_ids": [
+      525
+    ],
+    "voltage_kv": 138
+  },
+  "1731": {
+    "substations": [
+      "Gateway"
+    ],
+    "terminals": [
+      "Gateway-Washington Park"
+    ],
+    "terminal_ids": [
+      526
+    ],
+    "voltage_kv": 138
+  },
+  "1040": {
+    "substations": [
+      "Hollywood"
+    ],
+    "terminals": [
+      "Hollywood-Wilkinson"
+    ],
+    "terminal_ids": [
+      528
+    ],
+    "voltage_kv": 138
+  },
+  "820": {
+    "substations": [
+      "Lone Oak"
+    ],
+    "terminals": [
+      "Lone Oak-Quail Creek"
+    ],
+    "terminal_ids": [
+      530
+    ],
+    "voltage_kv": 138
+  },
+  "1435": {
+    "substations": [
+      "Renfrow"
+    ],
+    "terminals": [
+      "Renfrow Transformer 2 (138-345kV)"
+    ],
+    "terminal_ids": [
+      532
+    ],
+    "voltage_kv": 138
+  },
+  "1643": {
+    "substations": [
+      "Lula"
+    ],
+    "terminals": [
+      "Lula-(WFEC)Stonewall"
+    ],
+    "terminal_ids": [
+      533
+    ],
+    "voltage_kv": 138
+  },
+  "1729": {
+    "substations": [
+      "Mathewson"
+    ],
+    "terminals": [
+      "Mathewson-Traverse Wind*"
+    ],
+    "terminal_ids": [
+      534
+    ],
+    "voltage_kv": 345
+  },
+  "1705": {
+    "substations": [
+      "Woodring"
+    ],
+    "terminals": [
+      "Woodring-Skeleton Creek*"
+    ],
+    "terminal_ids": [
+      536
+    ],
+    "voltage_kv": 345
+  }
+}
